@@ -82,7 +82,10 @@ export const sources = [
   },
 ];
 
-export const BASE_URL = "https://saurav.tech/NewsAPI/";
+// Free, key-less news data from the open-source SauravKanchan/NewsAPI project.
+// Its old saurav.tech address stopped serving data, so the files are read from GitHub.
+export const BASE_URL =
+  "https://raw.githubusercontent.com/SauravKanchan/NewsAPI/master";
 
 export const getNewsAPI = (category, country = "in") => {
   return `${BASE_URL}/top-headlines/category/${category}/${country}.json`;
